@@ -19,12 +19,22 @@ This information restricts the most likely mechanisms of the disease etiology su
 
 Additionally, the arid and ion-poor environment might be expected to lead to organisms that can naturally form highly protective cell walls and/or biofilm structures to protect from desiccation as well as be expected to aggressively acquire and store essential nutrients like calcium and sodium during brief wet periods.
 
-TO DO: Does _Madurella_ have any identifiable quarum sensing or social genes? Does it make unusual toughining modifications to its cell wall that humans lack effective PAMP response to or lack _in-situ_ degredation capacity for cleanup? 
+TO DO
+Research - Does _Madurella_ have any identifiable quarum sensing or social genes? Does it make unusual toughining modifications to its cell wall that humans lack effective PAMP response to or lack _in-situ_ degredation capacity for cleanup? 
 
-MOLECULES: None suggested 
+MOLECULES
+None suggested 
 
-### Hyp 2: Detoxification of zinc and copper granzyme attack
+### Hyp 2: Detoxification of zinc and copper neutrophil/macrophage attack
 
+One feature of grains from _Madurella mycetomatis_ is that they are substantially enriched in zinc and copper compared to surrounding tissues [Ibrahim et al 2013](https://doi.org/10.1371/journal.pone.0057774)). This is particulary interesting, as one of the anti-microbial actions of neutrophils and macrophages is to attempt to flood a target in a phagosome with toxic levels of zinc and copper while at the same time depriving them of iron and manganese ions ([Niederweis et al 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC4521620/)). This is accompanied by a flood of reactive oxygen species, mainly hydrogen peroxide, into the phagosome region by stimulation of multiple pathways to create a "respiratory burst" designed to kill the microbe  ([Canton et al 2021](https://doi.org/10.3389/fimmu.2021.734229)). Copper ion can participate in a Fenton-like reaction with the hydrogen peroxide to generate highly reactive, short lived hydroxyl radical molecules that further increases the toxicity of the respiratory burst inside the phagosome vesicle or invaginated region ([Leng et al 2026](https://doi.org/10.3390/vetsci13060511)). It is also noted in this review that copper promotes activation of the NF-$\kappa K$B pathway that leads to macrophages switching to the anti-inflammatory M2 type that cleans up the infection site after the initial agressive immune response.  
+
+_Mycobacterium tuberculosis_, the causitive agent of tuberculosis, is known to resist zinc influx by induction of gene _CtpC_, a P<sub>1</sub>-type heavy metal-transporting ATPases ([Botella et al 2011](https://doi.org/10.1016/j.chom.2011.08.006)). The elevated copper and zinc concentration in a mycetoma grain is also suggestive of proteins or chemicals with ion binding sites that get caught in the cement matric or melanized layers. Potential interventions points might disrupt this process, but simple experiments could also be designed (maybe have already been done?) by adding extra ions or chelators to developing grains. 
+
+To DO
+- Examine _Madurella mycetomatis_ genome for P<sub>1</sub> ATPases, search for known molecules that inhibit this target class
+- Look for abundently secreted metal binding proteins in _Madurella mycetomatis_ gene expression & proteomics datasets
+- Look for known inhibitors of macrophage copper/zinc transporters
 
 ### Hyp 3: Calcium sequestration and storage links bone degradation and grain cement formation
 ### Hyp 4: Vitamin D deficiency or interference targets bone degradation
