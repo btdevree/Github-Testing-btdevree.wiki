@@ -27,7 +27,7 @@ None suggested
 
 ### Hyp 2: Detoxification of zinc and copper neutrophil/macrophage attack
 
-One feature of grains from _Madurella mycetomatis_ is that they are substantially enriched in zinc and copper compared to surrounding tissues [Ibrahim et al 2013](https://doi.org/10.1371/journal.pone.0057774)). This is particulary interesting, as one of the anti-microbial actions of neutrophils and macrophages is to attempt to flood a target in a phagosome with toxic levels of zinc and copper while at the same time depriving them of iron and manganese ions ([Niederweis et al 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC4521620/)). This is accompanied by a flood of reactive oxygen species, mainly hydrogen peroxide, into the phagosome region by stimulation of multiple pathways to create a "respiratory burst" designed to kill the microbe  ([Canton et al 2021](https://doi.org/10.3389/fimmu.2021.734229)). Copper ion can participate in a Fenton-like reaction with the hydrogen peroxide to generate highly reactive, short lived hydroxyl radical molecules that further increases the toxicity of the respiratory burst inside the phagosome vesicle or invaginated region ([Leng et al 2026](https://doi.org/10.3390/vetsci13060511)). It is also noted in this review that copper promotes activation of the NF-$\kappa$B pathway that leads to macrophages switching to the anti-inflammatory M2 type that cleans up the infection site after the initial agressive immune response.  
+One feature of grains from _Madurella mycetomatis_ is that they are substantially enriched in zinc and copper compared to surrounding tissues [Ibrahim et al 2013](https://doi.org/10.1371/journal.pone.0057774)). This is particulary interesting, as one of the anti-microbial actions of neutrophils and macrophages is to attempt to flood a target in a phagosome with toxic levels of zinc and copper while at the same time depriving them of iron and manganese ions ([Niederweis et al 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC4521620/)). This is accompanied by a flood of reactive oxygen species, mainly hydrogen peroxide, into the phagosome region by stimulation of multiple pathways to create a "respiratory burst" designed to kill the microbe  ([Canton et al 2021](https://doi.org/10.3389/fimmu.2021.734229)). Copper ion can participate in a Fenton-like reaction with the hydrogen peroxide to generate highly reactive, short lived hydroxyl radical molecules that further increases the toxicity of the respiratory burst inside the phagosome vesicle or invaginated region ([Leng et al 2026](https://doi.org/10.3390/vetsci13060511)). It is also noted in this review that copper promotes activation of the NF-&kappa;B pathway that leads to macrophages switching to the anti-inflammatory M2 type that cleans up the infection site after the initial agressive immune response.  
 
 _Mycobacterium tuberculosis_, the causitive agent of tuberculosis, is known to resist zinc influx by induction of gene _CtpC_, a P<sub>1</sub>-type heavy metal-transporting ATPases ([Botella et al 2011](https://doi.org/10.1016/j.chom.2011.08.006)). The elevated copper and zinc concentration in a mycetoma grain is also suggestive of proteins or chemicals with ion binding sites that get caught in the cement matric or melanized layers. Potential interventions points might disrupt this process, but simple experiments could also be designed (maybe have already been done?) by adding extra ions or chelators to developing grains. 
 
@@ -37,6 +37,19 @@ To DO
 - Look for known inhibitors of macrophage copper/zinc transporters
 
 ### Hyp 3: Calcium sequestration and storage links bone degradation and grain cement formation
+
+One consequence of _Madurella mycetomatis_ living with calcium poor soils and arid seasons might be an aggressive approach to calcium intake, when available, and sequestration for hard times. This behavior would be consistent with mycetoma's more aggressive expansion into bone compared to its slower progression through other types of tissues ([El Yachioui et al. 2025](https://doi.org/10.1007/s00253-025-13580-5)).
+
+A mechanism like this would likely be mediated by fungal secretion of high-affinity calcium binding chemicals or proteins that are re-internalized by cell surface receptors or collected by endocytosis, similar to iron siderophore systems. The calcium would then be deposited into vacuoles for future use. A review with known families of fungal calcium ion channels and pumps can be found here ([Lange and Pieter 2020](https://doi.org/10.3389/fmicb.2019.03100)) and has good starting points for comparison to _Madurella mycetomatis_ genes.
+
+An additional possibility might be a mechanism where something from _Madurella mycetomatis_ activates existing osteoclasts in the bone tissue, causing bone degradation unbalanced by sufficient osteoblast activity. This would suggest looking for cytokine-like ligands that mimic receptor activator of nuclear factor kappa-B ligand (RANKL), osteoprotegerin (OPG) or other TNF family cytokines. It seems reasonable that such ligands might also work against other phagocytosing cells such as the macrophages and neutrophils that fail to correctly clear the mycetoma grain.
+
+To DO
+- Examine _Madurella mycetomatis_ genome for calcium channels, search for known molecules that inhibit this target class
+- Look for abundently secreted calcium binding proteins in _Madurella mycetomatis_ gene expression & proteomics datasets
+- Look for TNF family ligands in _Madurella mycetomatis_, test any known TNF family inhibitors
+
+
 ### Hyp 4: Vitamin D deficiency or interference targets bone degradation
 ### Hyp 5: Iron siderophore inhibits immune response
 ### Hyp 6: Oxidized lipids - leukotriene-like compounds manipulate neutrophil response 
@@ -45,4 +58,5 @@ To DO
 TB & Atherosclerosis
 ### Hyp 9: Necrotroph lifestyle - melinization protects from plant defence compounds and neutriphil attack
 ### Hyp 10: Necrotroph lifestyle - hypersensitive response effectors also hit old pathway or basic metablites in humans
+### Hyp 11: Symbiotic lifestyle - calcium signalling of others from common symbiotic signaling pathway manipulates immune response
 
