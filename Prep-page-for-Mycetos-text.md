@@ -49,8 +49,12 @@ To DO
 - Look for abundently secreted calcium binding proteins in _Madurella mycetomatis_ gene expression & proteomics datasets
 - Look for TNF family ligands in _Madurella mycetomatis_, test any known TNF family inhibitors
 
+### Hyp 4: Vitamin D deficiency or interference enables bone degradation and inhibits macrophage phagosome function
+Another potential cause of both increased suseptibility to bone loss due to _Madurella mycetomatis_ infection and impared macrophgage function could be vitamin D deficency. 
 
-### Hyp 4: Vitamin D deficiency or interference targets bone degradation
+It is important for serum calcium levels to be maintained at a very tight level, so when they start to drop parathyroid hormone (PTH) stimulates calcium release into blood by, 1) increased intestinal intake, 2) improved recovery in the kidneys, and 3) increased demineralization of bone. PTH also stimulates Vitamin D conversion to its active form, calcitriol, which inhibits mechanism 3 most potently, then 2, and finally helps shut down mechanim 1 when calcium levels are sufficent. Thus, vitamin D deficicency leads to inappropreate calcium homeostasis that relies too hevily on the last-preferred calcium source, and would likwise be expected to lead to less resistance on other stressors that cause bone demineralization as well, such as mycetoma infection. 
+
+
 ### Hyp 5: Iron siderophore inhibits immune response
 ### Hyp 6: Oxidized lipids - leukotriene-like compounds manipulate neutrophil response 
 ### Hyp 7: Oxidized lipids - endocannabinoid-like compounds suppress macrophages and pain
