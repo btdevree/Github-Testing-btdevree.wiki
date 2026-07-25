@@ -81,7 +81,10 @@ TO DO:
 
 ### Hyp 6: Oxidized lipids - leukotriene-like compounds manipulate neutrophil response 
 ### Hyp 7: Oxidized lipids - endocannabinoid-like compounds suppress macrophages and pain
-### Hyp 8: Oxidized lipids - macrophage becomes foam cell-like
+### H8: Oxidized lipids - macrophage becomes foam cell-like
+
+Macrophages and some other cell types are known to be transformed into a phenotype characterized by reduced motility and an extensive collection intracellular lipid bodies, known as foam cells for their histological appearance. These cells are well known as major contributors to arterial plaque development in atherosclerosis, but are also found to contribute to diverse disfunctions such as Alzhimer's disease and diabeties. Interestingly, tuburculosis granulomas also feature lots of foam cells. 
+
 TB & Atherosclerosis
 ### Hyp 9: Necrotroph lifestyle - melinization protects from plant defence compounds and neutriphil attack
 ### Hyp 10: Necrotroph lifestyle - hypersensitive response effectors also hit old pathway or basic metablites in humans
