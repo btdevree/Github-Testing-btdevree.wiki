@@ -83,7 +83,9 @@ TO DO:
 ### Hyp 7: Oxidized lipids - endocannabinoid-like compounds suppress macrophages and pain
 ### H8: Oxidized lipids - macrophage becomes foam cell-like
 
-Macrophages and some other cell types are known to be transformed into a phenotype characterized by reduced motility and an extensive collection intracellular lipid bodies, known as foam cells for their histological appearance. These cells are well known as major contributors to arterial plaque development in atherosclerosis, but are also found to contribute to diverse disfunctions such as Alzhimer's disease and diabeties. Interestingly, tuburculosis granulomas also feature lots of foam cells. 
+Macrophages and some other cell types are known to be transformed into a phenotype characterized by reduced motility and an extensive collection intracellular lipid bodies, known as foam cells for their histological appearance. These cells are well known as major contributors to arterial plaque development in atherosclerosis, but are also found to contribute to the pathology of Alzheimer's disease and diabetes. Interestingly, tuberculosis granulomas also create lots of foam cells characterized by including of the very long pathogen lipid mycolic acid instead of the cholesterol accumulation typically found in atherosclerosis ([Florance and Ramasubbu 2022](https://doi.org/10.3390/ijms24010589)).
+
+
 
 TB & Atherosclerosis
 ### Hyp 9: Necrotroph lifestyle - melinization protects from plant defence compounds and neutriphil attack
