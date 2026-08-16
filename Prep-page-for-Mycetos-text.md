@@ -79,9 +79,15 @@ TO DO:
 - Genetic or pharmacological analysis to see if an iron sidrophore importer exists in _M. mycetomatis_.
 - Does ferritin stimulate endocytosis in _M. mycetomatis_? Is _M. mycetomatis_ siderophore able to enter human immune cells?
 
-### Hyp 6: Oxidized lipids - leukotriene-like compounds manipulate neutrophil response 
-### Hyp 7: Oxidized lipids - endocannabinoid-like compounds suppress macrophages and pain
-### H8: Oxidized lipids - macrophage becomes foam cell-like
+### Hyp 6: Oxidized lipids - leukotriene-like and endocannabinoid-like compounds manipulate neutrophil and macrophages response and pain perception 
+
+It is notable that a mycetoma grain is both lipid-rich and exposed to both melanization and attack by ROS generation. This might create an enviroment where the lipid molecules can be modified into bioactive lipid compounds, albeit in a pretty chaotic chemical enviroment. Unfortunatly, I have so far failed to identify any detailed studies of the lipid species created by _M. mycetomatis_, but it is reasonably common in general for fungi to have high concentrations of long-chain polyunsaturated fatty acids like arachidonic and linoleic acid. 
+
+TO DO:
+- Can pain-supressing endocanniboid-like compounds be isolated from grains? 
+- Clinical question: do mycetoma legions also supress response to painful heat?
+
+### Hyp 7: Oxidized lipids - macrophage becomes foam cell-like
 
 Macrophages and some other cell types are known to be transformed into a phenotype characterized by reduced motility and an extensive collection intracellular lipid bodies, known as foam cells for their histological appearance. These cells are well known as major contributors to arterial plaque development in atherosclerosis, but are also found to contribute to the pathology of Alzheimer's disease and diabetes. Interestingly, tuberculosis granulomas also create foam cells that include mycolic acid, a very long lipid that comes from the pathogen, as opposed to the cholesterol accumulation derived from oxidized LDL particles typically found in foam cells during atherosclerosis ([Florance and Ramasubbu 2022](https://doi.org/10.3390/ijms24010589)).
 
@@ -95,7 +101,7 @@ TO DO:
 - See if HMM model from Hsieh et al. can also find _M. mycetomatis_ protien domains that match.
 
 TB & Atherosclerosis
-### Hyp 9: Necrotroph lifestyle - melinization protects from plant defence compounds and neutriphil attack
-### Hyp 10: Necrotroph lifestyle - hypersensitive response effectors also hit old pathway or basic metablites in humans
-### Hyp 11: Symbiotic lifestyle - calcium signalling of others from common symbiotic signaling pathway manipulates immune response
+### Hyp 8: Necrotroph lifestyle - melinization protects from plant defence compounds and neutriphil attack
+### Hyp 9: Necrotroph lifestyle - hypersensitive response effectors also hit old pathway or basic metablites in humans
+### Hyp 10: Symbiotic lifestyle - calcium signalling of others from common symbiotic signaling pathway manipulates immune response
 
