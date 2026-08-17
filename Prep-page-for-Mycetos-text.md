@@ -81,11 +81,15 @@ TO DO:
 
 ### Hyp 6: Oxidized lipids - leukotriene-like and endocannabinoid-like compounds manipulate neutrophil and macrophages response and pain perception 
 
-It is notable that a mycetoma grain is both lipid-rich and exposed to both melanization and attack by ROS generation. This might create an enviroment where the lipid molecules can be modified into bioactive lipid compounds, albeit in a pretty chaotic chemical enviroment. Unfortunatly, I have so far failed to identify any detailed studies of the lipid species created by _M. mycetomatis_, but it is reasonably common in general for fungi to have high concentrations of long-chain polyunsaturated fatty acids like arachidonic and linoleic acid. 
+It is notable that a mycetoma grain is both lipid-rich and is the site of both melanization and attack by ROS generation. This might create an environment where the lipid molecules can be modified into bioactive lipid compounds, albeit in a pretty chaotic chemical environment. Unfortunately, I have so far failed to identify any detailed studies of the lipid species created by _M. mycetomatis_ or similar fungi, but it is common in general for filamentous fungi to incorporate long-chain polyunsaturated fatty acids like arachidonic and linoleic acid in their cell membranes and for signaling([Lin and Peng 2025](https://doi.org/10.1080/21505594.2025.2561826)). Various types of oxylipins can be created by pathogenic fungi using oxygenases, producing eicosanoids from arachidonic acid precursors that have action against mammalian system or jasmonic acid-type compounds from linoleic acid with activity against plants ([Fischer and Keller 2016](https://doi.org/10.1007/s12275-016-5620-z). Similar reactions could be made directly by the various ROS species present at the interface between immune cells and _M. mycetomatis_ cell walls, or catalyzed by oxygenases expected to be present for melanization, such as cytochrome P450s (heme containing) or tyrosinase (dicopper active site).
+
+
+
+
 
 TO DO:
 - Can pain-supressing endocanniboid-like compounds be isolated from grains? 
-- Clinical question: do mycetoma legions also supress response to painful heat?
+- Clinical question: do mycetoma legions also supress response to painful heat due to TRPV1 interaction?
 
 ### Hyp 7: Oxidized lipids - macrophage becomes foam cell-like
 
