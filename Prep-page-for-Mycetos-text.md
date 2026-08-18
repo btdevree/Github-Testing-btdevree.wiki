@@ -20,7 +20,7 @@ This information restricts the most likely mechanisms of the disease etiology su
 Additionally, the arid and ion-poor environment might be expected to lead to organisms that can naturally form highly protective cell walls and/or biofilm structures to protect from desiccation as well as be expected to aggressively acquire and store essential nutrients like calcium and sodium during brief wet periods.
 
 TO DO
-Research - Does _Madurella_ have any identifiable quarum sensing or social genes? Does it make unusual toughining modifications to its cell wall that humans lack effective PAMP response to or lack _in-situ_ degredation capacity for cleanup? 
+Research - Does _Madurella_ have any identifiable quorum sensing or social genes? Does it make unusual toughening modifications to its cell wall that humans lack effective PAMP response to or lack _in-situ_ degredation capacity for cleanup? 
 
 MOLECULES
 None suggested 
@@ -61,12 +61,12 @@ It is worth noting that vitamin D is deficiency is common, with about half of pe
 Vitamin D is well studied and many potential points of intervention can be found to test the hypothesis.
 
 TO DO:
-- Phosphate co-regulation with vitamin D - Fibroblast growth factor 23
-- Application of LL-37 or SAAP-148 mimic stimulated innate response
-- Application of IFN-&gamma; counters vitamin D inhibition of presentation to T cells
-- Application of IL-10 mimics vitamin D stimulation of Treg, allowing greater immune tolerance
-- Skin wounding upregulates CYP27B1 expression (and conversation of vitamin D metabolites into calcitriol) in keratinocytes, could be a side-effect of surgery that helps with mycetoma clearance
-- Processing of Cathelicidin into LL-37 requires neutrophil enzyme Proteinase 3 (PRTN3), look for _Madurella mycetomatis_ protease inhibitors that hit this
+- Phosphate co-regulation with vitamin D - Fibroblast growth factor 23.
+- Application of LL-37 or SAAP-148 mimic stimulated innate response.
+- Application of IFN-&gamma; counters vitamin D inhibition of presentation to T cells.
+- Application of IL-10 mimics vitamin D stimulation of Treg, allowing greater immune tolerance.
+- Skin wounding upregulates CYP27B1 expression (and conversation of vitamin D metabolites into calcitriol) in keratinocytes, could be a side-effect of surgery that helps with mycetoma clearance.
+- Processing of Cathelicidin into LL-37 requires neutrophil enzyme Proteinase 3 (PRTN3), look for _Madurella mycetomatis_ protease inhibitors that hit this.
 
 ### Hyp 5: Iron siderophore inhibits immune response
 
@@ -81,7 +81,9 @@ TO DO:
 
 ### Hyp 6: Oxidized lipids - leukotriene-like and endocannabinoid-like compounds manipulate neutrophil and macrophages response and pain perception 
 
-It is notable that a mycetoma grain is both lipid-rich and is the site of both melanization and attack by ROS generation. This might create an environment where the lipid molecules can be modified into bioactive lipid compounds, albeit in a pretty chaotic chemical environment. Unfortunately, I have so far failed to identify any detailed studies of the lipid species created by _M. mycetomatis_ or similar fungi, but it is common in general for filamentous fungi to incorporate long-chain polyunsaturated fatty acids like arachidonic and linoleic acid in their cell membranes and for signaling([Lin and Peng 2025](https://doi.org/10.1080/21505594.2025.2561826)). Various types of oxylipins can be created by pathogenic fungi using oxygenases, producing eicosanoids from arachidonic acid precursors that have action against mammalian system or jasmonic acid-type compounds from linoleic acid with activity against plants ([Fischer and Keller 2016](https://doi.org/10.1007/s12275-016-5620-z). Similar reactions could be made directly by the various ROS species present at the interface between immune cells and _M. mycetomatis_ cell walls, or catalyzed by oxygenases expected to be present for melanization, such as cytochrome P450s (heme containing) or tyrosinase (dicopper active site).
+It is notable that a mycetoma grain is both lipid-rich and is the site of both melanization and attack by ROS generation. This might create an environment where the lipid molecules can be modified into bioactive lipid compounds, albeit in a pretty chaotic chemical environment. Unfortunately, I have so far failed to identify any detailed studies of the lipid species created by _M. mycetomatis_ or similar fungi, but it is common in general for filamentous fungi to incorporate long-chain polyunsaturated fatty acids like arachidonic and linoleic acid in their cell membranes and for use in their own signaling pathways ([Lin and Peng 2025](https://doi.org/10.1080/21505594.2025.2561826)). Various types of oxylipins can be created by pathogenic fungi using oxygenases, producing eicosanoids from arachidonic acid precursors that have action against mammalian systems or jasmonic acid-type compounds from linoleic acid with activity against plants ([Fischer and Keller 2016](https://doi.org/10.1007/s12275-016-5620-z). Similar reactions could be made directly by the various ROS species present at the interface between immune cells and _M. mycetomatis_ cell walls, or catalyzed by oxygenases expected to be present for melanization, such as cytochrome P450s (heme containing) or laccases (dicopper active site).
+
+A curious feature of mycetomas is that patients often report that the lesions are painless, even though the wounds appear like they should be quite painful.  
 
 
 
