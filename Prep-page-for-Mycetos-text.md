@@ -102,14 +102,23 @@ TO DO:
 - Find CD36 inhibitor drugs to test with human blood samples and mouse CD36 KO studies.
 - Comorbidity with malaria, genetic analysis to see if CD36 mutants are depleated/enriched in patients. 
 - Make PfEMP1 CIDRα2.8 and other CD36-binding CIDR domains.
-- See if HMM model from Hsieh et al. can also find _M. mycetomatis_ protien domains that match.
+- See if HMM model from Hsieh et al. can also find _M. mycetomatis_ protein domains that match.
 
-### Hyp 8: Necrotroph lifestyle - melanization protects from plant defence compounds and neutrophil attack
-laccase, possible link to lignin degradation?
+### Hyp 8: Necrotroph lifestyle - melanization protects from plant defense compounds and neutrophil attack
+
+It is suggested that _Madurella mycetomatis_ is normally a soil fungus, gaining nutrition primarily through necrotrophic metabolism of biomass and is associated with acacia species, which are commonly thorny and provide the deep inoculation needed to initiate the disease ([Hassan et al. 2021](https://doi.org/10.1093/trstmh/trab076)). It is also capable of melanization, giving the mycetoma grains from this species their characteristic dark black color. One major class of commonly secreted enzymes the participate in both lignified biomass degradation and melanization are the multicopper-containing laccase enzymes. These enzymes transfer electrons from phenolic compounds to molecular oxygen, releasing 2 water molecules for every 4 phenolic free radicals produced, and these radicals can polymerize to become large complex polymers like lignin or melanin. Alternatively, the laccases can oxidize the phenolic parts of the polymers themselves and the free radical causes breakage of existing linkages and eventual breakdown into more oxidized fragments. Laccases can also be used to create or destroy soluble aromatic-containing molecules like fungal pigments and plant defense compounds like flavonoids and alkaloids ([Li et al 2026](https://doi.org/10.1038/s42003-026-10224-w)).
+
+[Lim et al. 2022](https://doi.org/10.1093/mmy/myac003) applied several melanization inhibitors to _Galleria mellonella_ larvae infected with _M. mycetomatis_, targeting the pathways that create the reduced phenolic precursor compounds that are subsequently polymerized. While the effects of the inhibitors were complex, the study did establish that, 1) inhibition of melanization increases effectiveness of the antifungal itraconazole, 2) melanization of the grains requires a capsule, but the grains can form without capsules and remain toxic even without melanization, and 3) there are signs that DHN-, DOPA-, and HGA-based melanization pathways are all possible in _M. mycetomatis_ and likely can be induced under the appropriate conditions. It may also be possible to weaken the fungus by inhibition of the final oxidation and polymerization reactions that take place outside of the plasma membrane, catalyzed by phenoloxidases such as tyrosinase and laccase. The laccases in particular are known to support promiscuous activity ([Molpeceres et al. 2026](https://doi.org/10.1021/acscatal.6c02012)) and might also modify endogenous compounds involved in the immune response to mycetoma infection, and the high concentration of copper found in the grains would be consistent with the involvement of large quantities of these multi-copper enzymes.
+
+TO DO:
+- Identify any multicopper phenoloxidases secreted by _M. mycetomatis_, especially those induced in the grains. Test effect of recombinant enzymes on human or mouse peripheral blood mononuclear cells.
+- The cystine-rich peptide PhenolOxidase Inhibitor (**POI**) from housefly is endogenously conjugated with dopamine and inhibits phenoloxidase ([Daquinag et al. 1999](https://doi.org/10.1021/bi9819834)), should test this and search for related peptides.
+- Nasty chemicals like cyanide and azide are known to inhibit copper enzymes, but are there any related compounds with less-broad toxicity for testing?
+
+
 ### Hyp 9: Necrotroph lifestyle - hypersensitive response effectors also hit old pathway or basic metablites in humans
 saponin degrdation enzymes, bcspl1 induce hr
 ### Hyp 10: Symbiotic lifestyle - calcium signalling of others from common symbiotic signaling pathway manipulates immune response
 Ca++ pulses
-### Hyp 11: Symbiotic lifestyle - Glycosaminoglycan is shared target of plant symbiosis and mammealian fungal recognition
+### Hyp 11: Symbiotic lifestyle - glycosaminoglycan is shared target of plant symbiosis and mammealian fungal recognition
 NOD factors, aggrecan binding GlcNAc, LysM domains
-
